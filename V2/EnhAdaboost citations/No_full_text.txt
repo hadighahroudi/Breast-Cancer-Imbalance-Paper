@@ -1,0 +1,6 @@
+Comparative Analysis of SMOTE and ROSE Oversampling Techniques for kNN-Based Autonomous Vehicle Behavior Modeling
+Experimental Evaluation of Resampling Techniques for Imbalanced Stroke Data
+A synergistic oversampling technique with differential evolution and safe level synthetic minority oversampling
+Constructive sample partition-based parameter-free sampling for class-overlapped imbalanced data classification
+Boosting semi-supervised regressor via confidence-weighted consistency regularization
+Radial-based oversampling based on differential evolution for imbalanced data
